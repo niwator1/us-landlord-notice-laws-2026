@@ -8,6 +8,9 @@ A curated open reference table of 2026 U.S. residential landlord compliance dead
 - **[Pay-or-Quit Notice Red-Flag Checker](https://landlordnoticekit.com/pay-or-quit-checker/)** — Catch fatal statutory defects in 3-day / 5-day / 14-day eviction notices (CA, TX, FL, NY, IL).
 - **[No-Subscription Landlord Form Alternatives](https://landlordnoticekit.com/lawdepot-alternative/)** — Compare one-time compliance kits vs. recurring legal subscriptions ([ezLandlordForms](https://landlordnoticekit.com/ezlandlordforms-alternative/), [eForms](https://landlordnoticekit.com/eforms-pricing/), [Rocket Lawyer](https://landlordnoticekit.com/rocket-lawyer-alternative/)).
 
+## Open Machine-Readable Dataset (CSV)
+- Download the structured 27-jurisdiction CSV dataset: [`us-landlord-notice-laws-2026.csv`](./us-landlord-notice-laws-2026.csv) (columns: `jurisdiction`, `state`, `statute`, `return_deadline_days`, `interest_required`, `deposit_cap`, `official_source_url`, `guide_url`).
+
 ## 2026 State & City Statutory Reference Table
 
 | Jurisdiction | Statutory Citation | Return Deadline | Primary Guide |
