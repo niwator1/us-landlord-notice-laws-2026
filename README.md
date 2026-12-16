@@ -1,20 +1,19 @@
-# 2026 U.S. Landlord Notice & Security Deposit Deduction Statute Index (41 States & Cities)
+# 2026 U.S. Landlord Notice & Security Deposit Deduction Statute Index (All 50 States + DC + 5 Cities — 56 Jurisdictions)
 
-A curated open reference table of 2026 U.S. residential landlord compliance deadlines, statutory citations, itemized deduction rules, rent-increase windows, and eviction notice checklists across **41 states and major cities**.
+A curated open reference table of 2026 U.S. residential landlord compliance deadlines, statutory citations, itemized deduction rules, rent-increase windows, and eviction notice checklists covering **all 50 U.S. states, Washington, D.C., and 5 major rent-control cities (56 verified jurisdictions)**.
 
 ## Free Interactive Compliance Tools & Statutory Notice Guides
-- **[30-Second Landlord Compliance Radar](https://landlordnoticekit.com/)** — Check your state's deposit return deadline, receipt rules, and statutory penalties.
-- **[Useful-Life Depreciation Safe-Cap Calculator](https://landlordnoticekit.com/depreciation-calculator/)** — Calculate legally defensible prorated deductions for carpet, paint, blinds, and appliances.
-- **[Pay-or-Quit Notice Red-Flag Checker](https://landlordnoticekit.com/pay-or-quit-checker/)** — Catch fatal statutory defects in 3-day / 5-day / 14-day notices.
+- **[30-Second Landlord Compliance Radar](https://landlordnoticekit.com/)** & **[All 56 States & Cities Directory](https://landlordnoticekit.com/states/)** — Check your state's deposit return deadline, receipt rules, and statutory penalties.
+- **[Useful-Life Depreciation Safe-Cap Calculator](https://landlordnoticekit.com/depreciation-calculator/)** — Calculate legally defensible prorated deductions for carpet (5–7 yr), paint (3 yr), blinds, and appliances.
+- **[Pay-or-Quit Notice Red-Flag Checker](https://landlordnoticekit.com/pay-or-quit-checker/)** — Catch fatal statutory defects in 3-day / 5-day / 14-day notices, including dedicated checkers for **[Florida 3-Day Notice (Fla. Stat. § 83.56(3))](https://landlordnoticekit.com/notices/florida-3-day-notice/)**, **[Illinois 5-Day Notice (735 ILCS 5/9-209)](https://landlordnoticekit.com/illinois-5-day-notice/)**, and **[New York 14-Day Rent Demand (RPAPL § 711(2))](https://landlordnoticekit.com/new-york-14-day-rent-demand/)**.
 - **[2026 Rent Increase Notice Deadline Calculator](https://landlordnoticekit.com/rent-increase-notice-calculator/)** — Verify 30/60/90-day statutory notice windows and earliest legal effective dates across 16 major states.
-- **[Illinois 5-Day Notice to Pay Rent Calculator (735 ILCS 5/9-209)](https://landlordnoticekit.com/illinois-5-day-notice/)** & **[New York 14-Day Rent Demand Calculator (RPAPL § 711(2))](https://landlordnoticekit.com/new-york-14-day-rent-demand/)** — State-specific statutory service & deadline calculators.
-- **[7 Costly Security Deposit Deduction Mistakes](https://landlordnoticekit.com/security-deposit-deduction-mistakes-landlords/)** — Avoid 2x–3x statutory bad-faith penalties.
-- **[No-Subscription Landlord Form Alternatives](https://landlordnoticekit.com/lawdepot-alternative/)** — Objective comparisons vs. [TurboTenant](https://landlordnoticekit.com/turbotenant-alternative/), [ezLandlordForms](https://landlordnoticekit.com/ezlandlordforms-alternative/), [eForms](https://landlordnoticekit.com/eforms-pricing/), and [Rocket Lawyer](https://landlordnoticekit.com/rocket-lawyer-alternative/). See also [Pricing](https://landlordnoticekit.com/pricing/) and [Changelog](https://landlordnoticekit.com/changelog/).
+- **[Michigan MCL § 554.609 Itemized Damages Guide](https://landlordnoticekit.com/michigan/)** & **[7 Costly Security Deposit Deduction Mistakes](https://landlordnoticekit.com/security-deposit-deduction-mistakes-landlords/)** — Avoid 2x–3x statutory bad-faith penalties.
+- **[No-Subscription Landlord Form Alternatives](https://landlordnoticekit.com/lawdepot-alternative/)** — Objective comparisons vs. [eForms](https://landlordnoticekit.com/eforms-alternative/), [TurboTenant](https://landlordnoticekit.com/turbotenant-alternative/), [ezLandlordForms](https://landlordnoticekit.com/ezlandlordforms-alternative/), [eForms Pricing](https://landlordnoticekit.com/eforms-pricing/), and [Rocket Lawyer](https://landlordnoticekit.com/rocket-lawyer-alternative/). See also [Pricing](https://landlordnoticekit.com/pricing/) and [Changelog](https://landlordnoticekit.com/changelog/).
 
 ## Open Machine-Readable Dataset (CSV · CC BY 4.0)
-- Download the structured 41-jurisdiction CSV dataset: [`us-landlord-notice-laws-2026.csv`](./us-landlord-notice-laws-2026.csv).
+- Download the structured **56-jurisdiction (All 50 States + DC + 5 Cities)** CSV dataset: [](./us-landlord-notice-laws-2026.csv).
 
-## 2026 State & City Statutory Reference Table
+## 2026 All-50-State & City Statutory Reference Table (56 Jurisdictions)
 
 | Jurisdiction | Statutory Citation | Return Deadline | Primary Guide |
 |---|---|---:|---|
@@ -59,6 +58,21 @@ A curated open reference table of 2026 U.S. residential landlord compliance dead
 | Arkansas | Ark. Code Ann. § 18-16-304 – 306 | 60 days | [Arkansas Landlord Guide](https://landlordnoticekit.com/arkansas/) |
 | Kansas | K.S.A. § 58-2550 | 30 days | [Kansas Landlord Guide](https://landlordnoticekit.com/kansas/) |
 | Mississippi | Miss. Code Ann. § 89-8-21 | 45 days | [Mississippi Landlord Guide](https://landlordnoticekit.com/mississippi/) |
+| Alaska | AS § 34.03.070 | 14 days | [Alaska Landlord Guide](https://landlordnoticekit.com/alaska/) |
+| Delaware | 25 Del. C. § 5514 | 20 days | [Delaware Landlord Guide](https://landlordnoticekit.com/delaware/) |
+| Hawaii | Haw. Rev. Stat. § 521-44 | 14 days | [Hawaii Landlord Guide](https://landlordnoticekit.com/hawaii/) |
+| Idaho | Idaho Code § 6-321 | 21 days | [Idaho Landlord Guide](https://landlordnoticekit.com/idaho/) |
+| Maine | 14 M.R.S. § 6031–6038 | 30 days | [Maine Landlord Guide](https://landlordnoticekit.com/maine/) |
+| Montana | Mont. Code Ann. § 70-25-201 to 204 | 30 days | [Montana Landlord Guide](https://landlordnoticekit.com/montana/) |
+| Nebraska | Neb. Rev. Stat. § 76-1416 | 14 days | [Nebraska Landlord Guide](https://landlordnoticekit.com/nebraska/) |
+| New Hampshire | N.H. RSA § 540-A:6 to 540-A:8 | 30 days | [New Hampshire Landlord Guide](https://landlordnoticekit.com/new-hampshire/) |
+| New Mexico | N.M. Stat. Ann. § 47-8-18 | 30 days | [New Mexico Landlord Guide](https://landlordnoticekit.com/new-mexico/) |
+| North Dakota | N.D.C.C. § 47-16-07.1 | 30 days | [North Dakota Landlord Guide](https://landlordnoticekit.com/north-dakota/) |
+| Rhode Island | R.I. Gen. Laws § 34-18-19 | 20 days | [Rhode Island Landlord Guide](https://landlordnoticekit.com/rhode-island/) |
+| South Dakota | SDCL § 43-32-6.1 & § 43-32-24 | 14 days | [South Dakota Landlord Guide](https://landlordnoticekit.com/south-dakota/) |
+| Vermont | 9 V.S.A. § 4461 | 14 days | [Vermont Landlord Guide](https://landlordnoticekit.com/vermont/) |
+| West Virginia | W. Va. Code § 37-6A-2 | 60 days | [West Virginia Landlord Guide](https://landlordnoticekit.com/west-virginia/) |
+| Wyoming | Wyo. Stat. § 1-21-1208 | 30 days | [Wyoming Landlord Guide](https://landlordnoticekit.com/wyoming/) |
 
 ## Disclaimer
 This open index is maintained for educational and statutory reference purposes. Always verify local municipal ordinances before serving formal notices.
