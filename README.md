@@ -11,7 +11,7 @@ A curated open reference table of 2026 U.S. residential landlord compliance dead
 - **[No-Subscription Landlord Form Alternatives](https://landlordnoticekit.com/lawdepot-alternative/)** — Objective comparisons vs. [eForms](https://landlordnoticekit.com/eforms-alternative/), [TurboTenant](https://landlordnoticekit.com/turbotenant-alternative/), [ezLandlordForms](https://landlordnoticekit.com/ezlandlordforms-alternative/), [eForms Pricing](https://landlordnoticekit.com/eforms-pricing/), and [Rocket Lawyer](https://landlordnoticekit.com/rocket-lawyer-alternative/). See also [Pricing](https://landlordnoticekit.com/pricing/) and [Changelog](https://landlordnoticekit.com/changelog/).
 
 ## Open Machine-Readable Dataset (CSV · CC BY 4.0)
-- Download the structured **56-jurisdiction (All 50 States + DC + 5 Cities)** CSV dataset: [](./us-landlord-notice-laws-2026.csv).
+- Download the structured **56-jurisdiction (All 50 States + DC + 5 Cities)** CSV dataset: [`us-landlord-notice-laws-2026.csv`](./us-landlord-notice-laws-2026.csv).
 
 ## 2026 All-50-State & City Statutory Reference Table (56 Jurisdictions)
 
