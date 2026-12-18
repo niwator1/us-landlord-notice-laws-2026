@@ -1,6 +1,6 @@
 # 2026 U.S. Landlord Notice & Security Deposit Deduction Statute Index (All 50 States + DC + 5 Cities — 56 Jurisdictions)
 
-A curated open reference table of 2026 U.S. residential landlord compliance deadlines, statutory citations, itemized deduction rules, rent-increase windows, and eviction notice checklists covering **all 50 U.S. states, Washington, D.C., and 5 major rent-control cities (56 verified jurisdictions)**.
+A curated open reference table of 2026 U.S. residential landlord compliance deadlines, statutory citations, itemized deduction rules, rent-increase windows, and eviction notice checklists covering **all 50 U.S. states, Washington, D.C., and 5 major rent-control cities (56 verified jurisdictions, 94 total pages including eviction notice guides, top-6 state rent-increase notice guides, and 3 free compliance calculators)**.
 
 ## Free Interactive Compliance Tools, First-Party Report & Statutory Notice Guides
 - **[2026 U.S. Landlord Notice & Deposit Compliance Statistical Report](https://landlordnoticekit.com/2026-us-landlord-notice-compliance-report/)** — First-party 56-jurisdiction breakdown of statutory deposit return windows, itemized deduction rules, and notice compliance benchmarks.
@@ -12,7 +12,14 @@ A curated open reference table of 2026 U.S. residential landlord compliance dead
   - **[Texas Notice to Cure or Vacate (Tex. Prop. Code § 24.005)](https://landlordnoticekit.com/notices/texas-notice-to-cure/)**
   - **[Florida 30-Day Notice to Vacate (Fla. Stat. § 83.57(3))](https://landlordnoticekit.com/notices/florida-30-day-notice-to-vacate/)** & **[Florida 3-Day Notice (Fla. Stat. § 83.56(3))](https://landlordnoticekit.com/notices/florida-3-day-notice/)**
   - **[Illinois 5-Day Notice & Chicago RLTO (735 ILCS 5/9-209)](https://landlordnoticekit.com/illinois-5-day-notice/)** & **[New York 14-Day Rent Demand (RPAPL § 711(2))](https://landlordnoticekit.com/new-york-14-day-rent-demand/)**
+  - **[New York Eviction Notice Types (RPAPL § 711 / § 226-c — 14-Day Rent Demand & 30/60/90-Day Termination)](https://landlordnoticekit.com/notices/new-york-eviction-notice-types/)**
 - **[2026 Rent Increase Notice Deadline Calculator](https://landlordnoticekit.com/rent-increase-notice-calculator/)** — Verify 30/60/90-day statutory notice windows and earliest legal effective dates across 16 major states.
+  - **[California Rent Increase Notice (AB 1482 / Civ. Code § 827 — 30/90-Day Rules)](https://landlordnoticekit.com/notices/california-rent-increase-notice/)**
+  - **[Texas Rent Increase Notice (Tex. Prop. Code § 91.001 — Month-to-Month & Renewal Windows)](https://landlordnoticekit.com/notices/texas-rent-increase-notice/)**
+  - **[Florida Rent Increase Notice (Fla. Stat. § 83.57 — 30-Day Month-to-Month Notice)](https://landlordnoticekit.com/notices/florida-rent-increase-notice/)**
+  - **[New York Rent Increase Notice (RPL § 226-c — 30/60/90-Day & NYC Good Cause)](https://landlordnoticekit.com/notices/new-york-rent-increase-notice/)**
+  - **[Illinois Rent Increase Notice (735 ILCS 5/9-207 & Chicago Fair Notice MCC § 5-12-130(j))](https://landlordnoticekit.com/notices/illinois-rent-increase-notice/)**
+  - **[Georgia Rent Increase Notice (O.C.G.A. § 44-7-7 — 60-Day Landlord / 30-Day Tenant Rule)](https://landlordnoticekit.com/notices/georgia-rent-increase-notice/)**
 - **[Michigan MCL § 554.609 Itemized Damages Guide](https://landlordnoticekit.com/michigan/)** & **[7 Costly Security Deposit Deduction Mistakes](https://landlordnoticekit.com/security-deposit-deduction-mistakes-landlords/)** — Avoid 2x–3x statutory bad-faith penalties.
 - **[No-Subscription Landlord Form Alternatives](https://landlordnoticekit.com/lawdepot-alternative/)** — Objective comparisons vs. [eForms](https://landlordnoticekit.com/eforms-alternative/), [TurboTenant](https://landlordnoticekit.com/turbotenant-alternative/), [ezLandlordForms](https://landlordnoticekit.com/ezlandlordforms-alternative/), [eForms Pricing](https://landlordnoticekit.com/eforms-pricing/), and [Rocket Lawyer](https://landlordnoticekit.com/rocket-lawyer-alternative/). See also [Pricing](https://landlordnoticekit.com/pricing/) and [Changelog](https://landlordnoticekit.com/changelog/).
 
