@@ -1,6 +1,6 @@
 # 2026 U.S. Landlord Notice & Security Deposit Deduction Statute Index (All 50 States + DC + 5 Cities — 56 Jurisdictions)
 
-A curated open reference table of 2026 U.S. residential landlord compliance deadlines, statutory citations, itemized deduction rules, rent-increase windows, and eviction notice checklists covering **all 50 U.S. states, Washington, D.C., and 5 major rent-control cities (56 verified jurisdictions, 94 total pages including eviction notice guides, top-6 state rent-increase notice guides, and 3 free compliance calculators)**.
+A curated open reference table of 2026 U.S. residential landlord compliance deadlines, statutory citations, itemized deduction rules, rent-increase notice windows & caps, and eviction notice checklists covering **all 50 U.S. states, Washington, D.C., and 5 major rent-control cities (56 verified jurisdictions, 97 total pages including eviction notice guides, 9 major regulated/high-demand state rent-increase notice guides, and 3 free compliance calculators)**.
 
 ## Free Interactive Compliance Tools, First-Party Report & Statutory Notice Guides
 - **[2026 U.S. Landlord Notice & Deposit Compliance Statistical Report](https://landlordnoticekit.com/2026-us-landlord-notice-compliance-report/)** — First-party 56-jurisdiction breakdown of statutory deposit return windows, itemized deduction rules, and notice compliance benchmarks.
@@ -13,18 +13,36 @@ A curated open reference table of 2026 U.S. residential landlord compliance dead
   - **[Florida 30-Day Notice to Vacate (Fla. Stat. § 83.57(3))](https://landlordnoticekit.com/notices/florida-30-day-notice-to-vacate/)** & **[Florida 3-Day Notice (Fla. Stat. § 83.56(3))](https://landlordnoticekit.com/notices/florida-3-day-notice/)**
   - **[Illinois 5-Day Notice & Chicago RLTO (735 ILCS 5/9-209)](https://landlordnoticekit.com/illinois-5-day-notice/)** & **[New York 14-Day Rent Demand (RPAPL § 711(2))](https://landlordnoticekit.com/new-york-14-day-rent-demand/)**
   - **[New York Eviction Notice Types (RPAPL § 711 / § 226-c — 14-Day Rent Demand & 30/60/90-Day Termination)](https://landlordnoticekit.com/notices/new-york-eviction-notice-types/)**
-- **[2026 Rent Increase Notice Deadline Calculator](https://landlordnoticekit.com/rent-increase-notice-calculator/)** — Verify 30/60/90-day statutory notice windows and earliest legal effective dates across 16 major states.
+- **[2026 Rent Increase Notice Deadline Calculator](https://landlordnoticekit.com/rent-increase-notice-calculator/)** — Verify 30/60/90/180-day statutory notice windows, 2026 statutory caps (including WA HB 1217 & OR DAS), and earliest legal effective dates across 16 major states, plus dedicated 9-state statutory guides:
   - **[California Rent Increase Notice (AB 1482 / Civ. Code § 827 — 30/90-Day Rules)](https://landlordnoticekit.com/notices/california-rent-increase-notice/)**
   - **[Texas Rent Increase Notice (Tex. Prop. Code § 91.001 — Month-to-Month & Renewal Windows)](https://landlordnoticekit.com/notices/texas-rent-increase-notice/)**
-  - **[Florida Rent Increase Notice (Fla. Stat. § 83.57 — 30-Day Month-to-Month Notice)](https://landlordnoticekit.com/notices/florida-rent-increase-notice/)**
+  - **[Florida Rent Increase Notice (Fla. Stat. § 83.57 — 30-Day HB 1417 Rule)](https://landlordnoticekit.com/notices/florida-rent-increase-notice/)**
   - **[New York Rent Increase Notice (RPL § 226-c — 30/60/90-Day & NYC Good Cause)](https://landlordnoticekit.com/notices/new-york-rent-increase-notice/)**
   - **[Illinois Rent Increase Notice (735 ILCS 5/9-207 & Chicago Fair Notice MCC § 5-12-130(j))](https://landlordnoticekit.com/notices/illinois-rent-increase-notice/)**
   - **[Georgia Rent Increase Notice (O.C.G.A. § 44-7-7 — 60-Day Landlord / 30-Day Tenant Rule)](https://landlordnoticekit.com/notices/georgia-rent-increase-notice/)**
+  - **[Oregon Rent Increase Notice (ORS § 90.323 / § 90.324 — 90-Day, Year-1 Ban & 2026 DAS 9.5% Cap)](https://landlordnoticekit.com/notices/oregon-rent-increase-notice/)**
+  - **[Washington Rent Increase Notice (RCW § 59.18.140 / HB 1217 — 90-Day, 2026 9.683% Cap & Seattle 180-Day)](https://landlordnoticekit.com/notices/washington-rent-increase-notice/)**
+  - **[New Jersey Rent Increase Notice (N.J.S.A. § 2A:18-61.1(f) — 30-Day Notice to Quit & Anti-Eviction Act)](https://landlordnoticekit.com/notices/new-jersey-rent-increase-notice/)**
 - **[Michigan MCL § 554.609 Itemized Damages Guide](https://landlordnoticekit.com/michigan/)** & **[7 Costly Security Deposit Deduction Mistakes](https://landlordnoticekit.com/security-deposit-deduction-mistakes-landlords/)** — Avoid 2x–3x statutory bad-faith penalties.
 - **[No-Subscription Landlord Form Alternatives](https://landlordnoticekit.com/lawdepot-alternative/)** — Objective comparisons vs. [eForms](https://landlordnoticekit.com/eforms-alternative/), [TurboTenant](https://landlordnoticekit.com/turbotenant-alternative/), [ezLandlordForms](https://landlordnoticekit.com/ezlandlordforms-alternative/), [eForms Pricing](https://landlordnoticekit.com/eforms-pricing/), and [Rocket Lawyer](https://landlordnoticekit.com/rocket-lawyer-alternative/). See also [Pricing](https://landlordnoticekit.com/pricing/) and [Changelog](https://landlordnoticekit.com/changelog/).
 
-## Open Machine-Readable Dataset (CSV · CC BY 4.0)
-- Download the structured **56-jurisdiction (All 50 States + DC + 5 Cities)** CSV dataset: [`us-landlord-notice-laws-2026.csv`](./us-landlord-notice-laws-2026.csv).
+## Open Machine-Readable Datasets (CSV · CC BY 4.0)
+- **56-Jurisdiction Security Deposit & Landlord Notice Laws (All 50 States + DC + 5 Cities)**: [`us-landlord-notice-laws-2026.csv`](./us-landlord-notice-laws-2026.csv)
+- **9-State Rent Increase Notice Windows & 2026 Statutory Caps (CA/TX/FL/NY/IL/GA/OR/WA/NJ)**: [`us-rent-increase-notice-laws-2026.csv`](./us-rent-increase-notice-laws-2026.csv)
+
+## 2026 9-State Rent Increase Notice & Cap Reference Matrix
+
+| State | Primary Statute | Notice Window | 2026 Statutory Cap / Standard | Dedicated Guide |
+|---|---|---|---|---|
+| California | Cal. Civ. Code § 827 & § 1947.12 (AB 1482) | 30d (<=10%) / 90d (>10%) | 5% + CPI (max 10%, AB 1482) + local RSO | [CA Rent Increase Guide](https://landlordnoticekit.com/notices/california-rent-increase-notice/) |
+| Texas | Tex. Prop. Code § 91.001 & Loc. Gov. § 214.902 | 30 days (month-to-month) | None (local rent control preempted) | [TX Rent Increase Guide](https://landlordnoticekit.com/notices/texas-rent-increase-notice/) |
+| Florida | Fla. Stat. § 83.57 & § 125.0103 (HB 1417) | 30 days (month-to-month) | None (local rent control preempted) | [FL Rent Increase Guide](https://landlordnoticekit.com/notices/florida-rent-increase-notice/) |
+| New York | N.Y. Real Prop. Law § 226-c & Art. 6-A | 30 / 60 / 90 days (>=5% hike) | NYC Rent Stabilization & Good Cause (5%+CPI, max 10%) | [NY Rent Increase Guide](https://landlordnoticekit.com/notices/new-york-rent-increase-notice/) |
+| Illinois | 735 ILCS 5/9-207 & Chicago MCC § 5-12-130(j) | 30d statewide; 30/60/120d Chicago | None (50 ILCS 825/5 bars local caps) | [IL & Chicago Guide](https://landlordnoticekit.com/notices/illinois-rent-increase-notice/) |
+| Georgia | O.C.G.A. § 44-7-7 & § 44-7-19 | 60 days landlord / 30d tenant | None (local rent control preempted) | [GA Rent Increase Guide](https://landlordnoticekit.com/notices/georgia-rent-increase-notice/) |
+| Oregon | ORS § 90.323 & § 90.324 | 90 days + Year-1 ban | **9.5%** (2026 DAS cap; Portland >=10% relocation) | [OR Rent Increase Guide](https://landlordnoticekit.com/notices/oregon-rent-increase-notice/) |
+| Washington | RCW § 59.18.140 & **HB 1217** (eff. 2025-05-07) | 90d statewide / 180d Seattle + Year-1 ban | **9.683%** (2026 Commerce cap, 7%+CPI/10%) | [WA & Seattle Guide](https://landlordnoticekit.com/notices/washington-rent-increase-notice/) |
+| New Jersey | N.J.S.A. § 2A:18-61.1(f) (Anti-Eviction Act) | 30 days Notice to Quit + Offer | *Fromet* "not unconscionable" test + 100+ local caps | [NJ Rent Increase Guide](https://landlordnoticekit.com/notices/new-jersey-rent-increase-notice/) |
 
 ## 2026 All-50-State & City Statutory Reference Table (56 Jurisdictions)
 
